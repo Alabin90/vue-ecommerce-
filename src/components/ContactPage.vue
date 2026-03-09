@@ -73,7 +73,7 @@ export default {
       this.form = { name: "", email: "", message: "" };
     },
     sendViaWhatsApp() {
-      const phoneNumber = "+2348166223968";
+      const phoneNumber = "+2349161440379";
       const text = `Hello, my name is ${this.form.name}. ${this.form.message}`;
       const encodedText = encodeURIComponent(text);
       const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedText}`;

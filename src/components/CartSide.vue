@@ -51,7 +51,7 @@ export default {
         .join(", ");
       const total = `Total: $${this.totalPrice}`;
       const message = `Order Details: ${orderDetails}\n${total}`;
-      window.open(`https://wa.me/+2348166223968?text=${encodeURIComponent(message)}`, "_blank");
+      window.open(`https://wa.me/+2349161440379?text=${encodeURIComponent(message)}`, "_blank");
     },
     removeFromCart(index) {
       this.cart.splice(index, 1);
